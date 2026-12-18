@@ -1,0 +1,17 @@
+name: Feature request
+description: A specific, well-defined improvement. For open-ended ideas, use Discussions → Ideas.
+labels: [feature-request]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the problem or need?
+      description: What are you trying to do that Game Shelf makes hard?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+    validations:
+      required: true
